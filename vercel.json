@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://www.crazygames.com/game/2048",
+      "permanent": false
+    },
+    {
       "source": "/ad-click",
       "destination": "https://www.crazygames.com/game/2048",
       "permanent": false
