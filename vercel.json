@@ -3,7 +3,7 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://www.crazygames.com/game/2048",
+      "destination": "https://bunny-mocha.vercel.app/",
       "permanent": false
     },
     {
