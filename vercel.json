@@ -3,7 +3,7 @@
   "redirects": [
     {
       "source": "/ad-click",
-      "destination": "https://example.org/offsite-test",
+      "destination": "https://www.crazygames.com/game/2048",
       "permanent": false
     }
   ]
